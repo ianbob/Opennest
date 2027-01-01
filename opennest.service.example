@@ -1,0 +1,12 @@
+# /etc/systemd/system/opennest.service  ->  systemctl enable --now opennest
+[Unit]
+Description=OpenNest Global (by Ecovive Farm Africa)
+After=network.target
+[Service]
+WorkingDirectory=/opt/opennest
+EnvironmentFile=/opt/opennest/.env
+ExecStart=/usr/bin/node server.js
+Restart=always
+User=hub
+[Install]
+WantedBy=multi-user.target

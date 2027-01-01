@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenNest Pay</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a1f3c">
+<meta name="robots" content="noindex">
+<style>
+:root{--navy:#0a1f3c;--navy2:#10305a;--em:#19b38a;--em2:#0e8a68;--soft:#e3f6ef;--ink:#121c2b;--mute:#5a6677;--line:#d9e1ec;--paper:#f3f6fa;--card:#fff;--bad:#a8321f;--badsoft:#fbe3dd;--or:#b45309;--orsoft:#fdebd5}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--paper);color:var(--ink);font:15px/1.5 'Segoe UI',system-ui,sans-serif;min-height:100vh}
+.top{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
+.top b{font-size:17px;letter-spacing:.2px}.top span{display:block;font-size:12px;opacity:.85}
+#q{max-width:480px;margin:0 auto;padding:14px 14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:0 1px 2px rgba(10,31,60,.05),0 6px 18px rgba(10,31,60,.06)}
+.who{font-size:22px;font-weight:800;line-height:1.2;margin:2px 0 4px}.k{color:var(--mute);font-size:13px}
+.ver{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--em2);font-weight:700;font-size:12.5px;border-radius:99px;padding:3px 10px}
+.dest{border:2px solid var(--em);border-radius:12px;padding:12px;margin:12px 0 4px;background:linear-gradient(180deg,#f2fbf7,#fff)}
+.dest .l{font-size:12px;color:var(--mute);font-weight:700;text-transform:uppercase;letter-spacing:.05em}.dest .v{font-size:20px;font-weight:800;letter-spacing:.5px}
+.dest .n{font-size:13.5px;margin-top:4px}
+.warn{background:var(--orsoft);border-radius:10px;padding:10px 12px;font-size:13.5px;margin:10px 0}.bad{background:var(--badsoft);color:#5c1a0e;border-radius:12px;padding:14px;font-size:14.5px}
+label{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:13px;color:var(--mute);margin:10px 0}
+input{font:inherit;font-size:18px;padding:12px;border:1px solid var(--line);border-radius:10px;width:100%;background:#fff;color:var(--ink)}
+.amt{font-size:30px;font-weight:800;text-align:center}
+button{font:inherit;font-weight:700;font-size:16px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--em);color:#04211a;cursor:pointer;margin-top:8px}
+button.g{background:#fff;color:var(--navy);border:1px solid var(--line)}button:disabled{opacity:.55;cursor:default}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}.row b{text-align:right}
+.big{font-size:34px;font-weight:800;text-align:center;margin:6px 0}
+.ok{color:var(--em2);font-size:20px;font-weight:800;text-align:center}.err{color:var(--bad);font-weight:600;font-size:14px;min-height:1em;margin:6px 0 0}
+ol{padding-left:20px;margin:8px 0}ol li{margin:5px 0}.cp{display:inline-block;font:inherit;font-size:12px;width:auto;padding:3px 9px;margin:0 0 0 6px;border-radius:99px;background:var(--soft);color:var(--em2)}
+.chk{flex-direction:row;align-items:flex-start;gap:10px;color:var(--ink);font-weight:600;font-size:14px}.chk input{width:22px;height:22px;flex:none;margin-top:1px}
+.ph{width:60px;height:100px;border:3px solid var(--navy);border-radius:14px;position:relative;margin:0 auto 8px;background:#fff}.ph i{position:absolute;left:7px;right:7px;top:20px;height:40px;border-radius:6px;background:var(--em);opacity:.2;animation:p 1.4s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.15}50%{opacity:.6}}
+.foot{text-align:center;font-size:12px;color:var(--mute);margin-top:16px}.tag{font-weight:800;color:var(--navy)}
+a{color:var(--em2)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><svg width="36" height="36" style="flex:none" viewBox="0 0 64 64" aria-hidden="true"><path d="M44.5 13.5A20 20 0 1 0 52 30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M38 21.5A11 11 0 1 0 43 32" fill="none" stroke="#19b38a" stroke-width="4" stroke-linecap="round"/><circle cx="50.5" cy="17" r="4.2" fill="#19b38a"/></svg><div><b>OpenNest Pay</b><span>Scan. Confirm. Pay. Done.</span></div></div>
+<main id="q"><div class="card k">Loading…</div></main>
+<script src="/qrpay-core.js"></script>
+<script src="/qrpay-page.js"></script>
+</body>
+</html>

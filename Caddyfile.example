@@ -1,0 +1,12 @@
+# Automatic HTTPS. Replace the domain, point its DNS at the server, then: caddy run --config Caddyfile
+# The app listens only on 127.0.0.1:3000, so the public can reach it only through here (HTTPS).
+opennestglobal.co.ke, www.opennestglobal.co.ke {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+	request_body {
+		max_size 12MB
+	}
+	reverse_proxy 127.0.0.1:3000
+}

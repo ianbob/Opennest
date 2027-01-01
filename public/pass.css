@@ -1,0 +1,22 @@
+/* OpenNest Global 2.20.0: the Business Passport, on the public page and inside the member area. */
+.bp{--i:var(--ink,#121c2b);--m:var(--mute,#5a6677);--l:var(--line,#d9e1ec);--c:var(--card,#fff);--b:var(--green,#1d5fb8);--g:var(--good,#0e8a68);color:var(--i);max-width:940px;margin:0 auto;line-height:1.5;font-size:15px}
+.q-w.bp{padding-block:28px 56px}.bp .bp{padding:0}
+.bp h1{font-size:clamp(24px,4vw,34px);line-height:1.15;margin:2px 0 4px;letter-spacing:-.02em;overflow-wrap:anywhere}.bp h2{font-size:19px;margin:0 0 10px}.bp h3{font-size:15.5px;margin:14px 0 6px}.bp p{margin:0 0 8px}
+.bp-top{display:flex;gap:20px;align-items:center;background:#0a1f3c;color:#fff;border-radius:16px;padding:24px;margin-bottom:12px}.bp-top .bp-hd{flex:1;min-width:0}.bp-top p{color:#c9d8ec}.bp-top h1{color:#fff}
+.bp-k{font-size:13px;margin:0!important}.bp-id{font:700 18px/1.3 ui-monospace,Menlo,Consolas,monospace;color:#7fe0c1!important}
+.bp-logo{width:84px;height:84px;object-fit:contain;background:#fff;border-radius:12px;flex:none}.bp-qr{background:#fff;border-radius:12px;padding:6px;flex:none;line-height:0}
+.bp-bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:13.5px;color:var(--m);margin:0 0 12px}.bp-bar a{color:var(--b)}
+.bp-card{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:20px;margin:0 0 12px}.bp-card a{color:var(--b)}.bp-n{font-size:13px;color:var(--m)}.bp-tx{white-space:pre-line;max-width:70ch}
+.bp-dl{margin:0}.bp-dl>div{display:grid;grid-template-columns:minmax(120px,210px) 1fr;gap:4px 16px;padding:7px 0;border-top:1px solid var(--l)}.bp-dl>div:first-child{border-top:0}.bp-dl dt{color:var(--m);font-size:13.5px}.bp-dl dd{margin:0;overflow-wrap:anywhere}
+.bp-s{display:block;font-size:12px;color:var(--m)}.bp-s.ok{color:var(--g)}
+.bp-p{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12.5px;font-weight:650;background:#e7ecf3;color:#475467}.bp-p.ok{background:#d8f3e9;color:#075f47}.bp-p.ok2{background:#e1ebf7;color:#174e97}.bp-p.wait{background:#fdebd5;color:#8f4308}.bp-p.bad{background:#f7dcd5;color:#8c2817}
+.bp-v,.bp-r{list-style:none;margin:0;padding:0}.bp-v li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid var(--l)}.bp-v li:first-child{border-top:0}.bp-v li>div{min-width:0}.bp-v li>div:last-child{text-align:right;flex:0 1 44%}.bp-v span:not(.bp-p){display:block;font-size:12.5px;color:var(--m)}
+.bp-r li{border-top:1px solid var(--l)}.bp-r li:first-child{border-top:0}.bp summary{cursor:pointer;display:flex;justify-content:space-between;gap:12px;padding:9px 0}.bp-r p{font-size:13px;color:var(--m)}.bp-m{border-top:1px solid var(--l)}.bp-m summary span{color:var(--m);font-size:13.5px}
+.bp-it{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.bp-it article{border:1px solid var(--l);border-radius:12px;padding:14px}.bp-it h3{margin-top:0}.bp-it .bp-dl>div{grid-template-columns:110px 1fr;font-size:13.5px}
+.bp-sts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 12px}.bp-st b{display:block;font-size:26px;line-height:1.1}.bp-st span{font-size:13px;color:var(--m)}
+.bp-pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:12px}.bp-pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.bp blockquote{margin:12px 0 0;padding:12px 14px;border:1px solid var(--l);border-radius:12px}.bp blockquote span{display:block;font-size:12.5px;color:var(--m)}
+.bp-btn{display:inline-block;background:#1d5fb8;color:#fff!important;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:650}
+@media(max-width:640px){.bp-top{flex-wrap:wrap;padding:18px;gap:14px}.bp-top .bp-hd{flex-basis:100%;order:2}.bp-logo{width:60px;height:60px;order:1}.bp-qr{order:3}.bp-dl>div{grid-template-columns:1fr;gap:0}.bp-card{padding:16px}.bp-v li{flex-direction:column;gap:4px}.bp-v li>div:last-child{text-align:left}}
+#pb .bp section.bp-top{background:#0a1f3c;color:#fff;padding:24px;margin:0 0 12px}#pb .bp .bp-top h1{color:#fff}#pb .bp .bp-top p{color:#c9d8ec}#pb .bp section.bp-card{background:var(--c);padding:20px;margin:0 0 12px}#pb .bp h2{font-size:19px;line-height:1.3;margin:0 0 10px;letter-spacing:-.01em}#pb .bp h3{font-size:15.5px;margin:14px 0 6px}#pb .bp-it h3{margin-top:0}
+@media(max-width:640px){#pb .bp section.bp-top{padding:18px}#pb .bp section.bp-card{padding:16px}}

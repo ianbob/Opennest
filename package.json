@@ -1,0 +1,15 @@
+{
+  "name": "opennest-global",
+  "version": "2.21.0",
+  "private": true,
+  "description": "OpenNest Global: export and import trade management system: onboarding, transactions, commission and VAT invoicing, compliance navigation, certification, institutional verification, market intelligence, traceability and logistics marketplace, supply chain stores (stock, orders between manufacturers, distributors, wholesalers and retailers, low-stock SMS and email alerts), procurement (shop and compare, cart, purchase orders, invoices, online checkout with split settlement, refunds, reconciliation), role-based workspaces, service businesses (car washes, salons, barber shops, spas), central category register and admin onboarding, three ecosystems (Trade Gateway for international trade, Supply Chain Stores, Service Business) on shared services with one Administration dashboard and deny-by-default access (2.0.0), M-Pesa prompts (STK Push) into each payee's own till or paybill (2.3.0), OpenNest Pay smart QR payments and merchant collections (2.4.0), global trade intelligence (importer and exporter discovery, verification, connect), trade operations: quotations and negotiation, trade files, fleet, cold chain, customs, shipping line and trade banking desks, agents and referrals, sign-in by User ID (2.8.0), service financing linked to a quotation, job or supplier document (2.9.0), public listings with photos, search, share links and a home page fed by them (2.10.0)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/api-test.js && node test/market-test.js && node test/trace-test.js && node test/logistics-test.js && node test/sustain-test.js && node test/users-mail-test.js && node test/directory-test.js && node test/onboard-test.js && node test/forgot-test.js && node test/pay-test.js && node test/tms-test.js && node test/gw-test.js && node test/security-test.js && node test/bulk-test.js && node test/scm-test.js && node test/users-admin-test.js && node test/proc-test.js && node test/rbac-test.js && node test/svc-test.js && node test/eco-test.js && node test/mpesa-test.js && node test/qrpay-test.js && node test/gti-test.js && node test/hub-test.js && node test/tradeops-test.js && node test/prep-test.js && node test/scf-test.js && node test/fund-test.js && node test/repay-test.js && node test/lend-test.js && node test/pubs-test.js && node test/biz-test.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "UNLICENSED"
+}
